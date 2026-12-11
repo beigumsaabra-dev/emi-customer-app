@@ -1,0 +1,28 @@
+project_info": {
+    "project_number": "907766516029",
+    "project_id": "emi-mobile-locker-da45c",
+    "storage_bucket": "emi-mobile-locker-da45c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907766516029:android:b63fec80a982d2798e5d54",
+        "android_client_info": {
+          "package_name": "com.emilocker.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9PhOB9CLEBL9ZN9gIRC5p211VYBM6-kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -17,8 +17,17 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
+      - name: Setup Android SDK & Accept Licenses
         uses: android-actions/setup-android@v3
+        with:
+          api-level: 34
+          build-tools: '34.0.0'
+        env:
+          ANDROID_SDK_ROOT: ${{ env.ANDROID_HOME }}
+
+      - name: Accept SDK Licenses via sdkmanager
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
 
       - name: Generate Gradle Wrapper & Build Debug APK
         run: |
